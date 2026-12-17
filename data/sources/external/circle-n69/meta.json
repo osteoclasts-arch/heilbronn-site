@@ -1,5 +1,5 @@
 {
  "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
  "credit": "Ethan Hendren, December 2026",
- "note": "New configuration from computational search with exact verification; coordinates truncated toward zero to 30 decimals."
+ "note": "New configuration from computational search with exact verification; coordinates truncated toward zero to 30 decimals. Refined by Junsik Back, December 2026: one-point relocation search (multi-face random probing) followed by circle trust-region SLP polish; relative gain 8.080e-13; coordinates truncated toward zero to 30 decimals."
 }

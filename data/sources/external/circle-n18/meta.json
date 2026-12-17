@@ -1,5 +1,5 @@
 {
  "ref": "Ethan Hendren, numerical search, December 2026",
  "credit": "Ethan Hendren, December 2026",
- "note": "Found by numerical search; coordinates are the polished double-precision optimum, scaled into the unit disk, truncated toward zero (20 decimals) and checked exactly inside the disk."
+ "note": "Found by numerical search; coordinates are the polished double-precision optimum, scaled into the unit disk, truncated toward zero (20 decimals) and checked exactly inside the disk. Refined by Junsik Back, December 2026: one-point relocation search (multi-face random probing) followed by circle trust-region SLP polish; relative gain 7.613e-16; coordinates truncated toward zero to 30 decimals."
 }
