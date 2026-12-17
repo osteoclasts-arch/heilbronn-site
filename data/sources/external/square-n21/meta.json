@@ -1,5 +1,5 @@
 {
-  "ref": "Rob Gardiner, Heilbronn square configurations, September 2026.",
-  "credit": "Rob Gardiner, September 2026",
-  "note": "Search from random starting configurations"
+ "ref": "Rob Gardiner, Heilbronn square configurations, September 2026.",
+ "credit": "Rob Gardiner, September 2026",
+ "note": "Search from random starting configurations Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 3.015e-29); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
 }

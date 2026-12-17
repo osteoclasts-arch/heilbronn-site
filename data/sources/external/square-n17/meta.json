@@ -1,5 +1,5 @@
 {
  "ref": "github.com/cnemri/heilbronn-alphaevolve",
  "credit": "Chouaieb Nemri (AlphaEvolve, Google Cloud), August 2026",
- "note": "independently re-verified in exact arithmetic by this site"
+ "note": "independently re-verified in exact arithmetic by this site Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 1.882e-14); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
 }

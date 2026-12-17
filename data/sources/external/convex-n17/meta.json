@@ -1,5 +1,5 @@
 {
  "ref": "autoheilbronn v6 campaign; two independent exact rational verifiers",
  "credit": "Rhys Chappell, September 2026",
- "note": "Basin exploration with triangle-orientation changes and point reinsertion, followed by trust-region linear programming."
+ "note": "Basin exploration with triangle-orientation changes and point reinsertion, followed by trust-region linear programming. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 9.797e-16); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
 }

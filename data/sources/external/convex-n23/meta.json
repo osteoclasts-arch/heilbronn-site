@@ -1,5 +1,5 @@
 {
  "ref": "Original full-precision coordinates of Nathan Sudermann-Merx's August 2026 record submissions",
  "credit": "Nathan Sudermann-Merx, August 2026",
- "note": "Original author's full-precision coordinates for the entry credited to Sudermann-Merx (August 2026). orbit-seeded searcher (LP relocation, min-norm ascent), finished by sign-fixed cell QCP and equal-critical-area continuation"
+ "note": "Original author's full-precision coordinates for the entry credited to Sudermann-Merx (August 2026). orbit-seeded searcher (LP relocation, min-norm ascent), finished by sign-fixed cell QCP and equal-critical-area continuation Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 2.961e-14); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
 }

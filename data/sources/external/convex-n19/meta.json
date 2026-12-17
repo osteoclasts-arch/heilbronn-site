@@ -1,5 +1,5 @@
 {
  "ref": "spiralulam geometry-problems record_hunt pipeline, 2026-08-27",
  "credit": "Nathan Sudermann-Merx, August 2026",
- "note": "cold start restricted to cyclic and dihedral symmetry classes, then symmetry-breaking polish; the remaining flat direction closed by trust-region SLP"
+ "note": "cold start restricted to cyclic and dihedral symmetry classes, then symmetry-breaking polish; the remaining flat direction closed by trust-region SLP Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 1.599e-15); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
 }

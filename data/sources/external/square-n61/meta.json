@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 3499081141116757113, trial 6350, flip from elite",
-  "credit": "Henri Roeck, November 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+ "ref": "Ryzen numerical search, seed 3499081141116757113, trial 6350, flip from elite",
+ "credit": "Henri Roeck, November 2026",
+ "note": "Found by successive linear programming with point-set search moves in the unit square. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 7.059e-13); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
 }

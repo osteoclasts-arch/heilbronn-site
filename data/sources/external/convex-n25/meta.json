@@ -1,5 +1,5 @@
 {
  "ref": "github.com/rhyschappell (surgery/cascade search)",
  "credit": "Rhys Chappell, August 2026",
- "note": "Improves the previous value 0.008877423784 by 4.94%. Found by point insertion/deletion surgery between neighboring record configurations followed by constrained local maximin refinement."
+ "note": "Improves the previous value 0.008877423784 by 4.94%. Found by point insertion/deletion surgery between neighboring record configurations followed by constrained local maximin refinement. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 7.245e-14); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
 }

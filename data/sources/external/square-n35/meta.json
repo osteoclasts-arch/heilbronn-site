@@ -1,5 +1,5 @@
 {
  "ref": "autoheilbronn v7 campaign; two independent exact rational verifiers",
  "credit": "Rhys Chappell, October 2026",
- "note": "Basin exploration followed by full-configuration optimization and exact rational verification."
+ "note": "Basin exploration followed by full-configuration optimization and exact rational verification. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 5.224e-13); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
 }
